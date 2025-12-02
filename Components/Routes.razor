@@ -1,0 +1,16 @@
+﻿<Router AppAssembly="@typeof(Program).Assembly">
+    <Found Context="routeData">
+        <RouteView RouteData="@routeData" DefaultLayout="@typeof(Layout.MainLayout)" />
+        <FocusOnNavigate RouteData="@routeData" Selector="h1" />
+    </Found>
+    <NotFound>
+        <PageTitle>No encontrado - MangaKo</PageTitle>
+        <LayoutView Layout="@typeof(Layout.MainLayout)">
+            <div class="container text-center py-5">
+                <h1 class="display-1">404</h1>
+                <p class="lead">Lo sentimos, no encontramos esta página.</p>
+                <a href="/" class="btn btn-mangako-primary">🏠 Volver al inicio</a>
+            </div>
+        </LayoutView>
+    </NotFound>
+</Router>
